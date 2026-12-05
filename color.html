@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coastal Calm Color Scheme</title>
+  <style>
+    :root {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1d3557;
+      background: #f1faee;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+    }
+
+    main {
+      width: min(100%, 800px);
+      margin: 0 auto;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+      box-shadow: 0 4px 16px rgb(29 53 87 / 12%);
+    }
+
+    th,
+    td {
+      padding: 1rem;
+      border: 2px solid #ffffff;
+      text-align: left;
+    }
+
+    .scheme-name {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.75rem;
+      font-style: italic;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #f1faee;
+      background: #457b9d;
+      text-align: center;
+    }
+
+    thead th:not(.scheme-name) {
+      color: #ffffff;
+      background: #1d3557;
+    }
+
+    .navy {
+      color: #ffffff;
+      background: #1d3557;
+      font-weight: 700;
+    }
+
+    .blue {
+      color: #ffffff;
+      background: #457b9d;
+      font-weight: 700;
+    }
+
+    .cream {
+      color: #1d3557;
+      background: #f1faee;
+      font-weight: 700;
+    }
+
+    .coral {
+      color: #ffffff;
+      background: #e63946;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th class="scheme-name" colspan="4" scope="colgroup">Coastal Calm</th>
+          </tr>
+          <tr>
+            <th scope="col">Color name</th>
+            <th scope="col">Hex value</th>
+            <th scope="col">RGB value</th>
+            <th scope="col">HSL value</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th class="navy" scope="row">Deep Navy</th>
+            <td>#1D3557</td>
+            <td>rgb(29, 53, 87)</td>
+            <td>hsl(213, 50%, 23%)</td>
+          </tr>
+          <tr>
+            <th class="blue" scope="row">Harbor Blue</th>
+            <td>#457B9D</td>
+            <td>rgb(69, 123, 157)</td>
+            <td>hsl(203, 40%, 44%)</td>
+          </tr>
+          <tr>
+            <th class="cream" scope="row">Sea Foam Cream</th>
+            <td>#F1FAEE</td>
+            <td>rgb(241, 250, 238)</td>
+            <td>hsl(105, 55%, 96%)</td>
+          </tr>
+          <tr>
+            <th class="coral" scope="row">Coastal Coral</th>
+            <td>#E63946</td>
+            <td>rgb(230, 57, 70)</td>
+            <td>hsl(354, 78%, 56%)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>
