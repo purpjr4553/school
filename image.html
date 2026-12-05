@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Large Cats Gallery</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #252a30;
+      background: #f5f1e8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+    }
+
+    header {
+      padding: 1.5rem 1rem;
+      text-align: center;
+      color: #fff;
+      background: #365a3b;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: clamp(2rem, 6vw, 3.5rem);
+    }
+
+    main {
+      width: min(100% - 2rem, 1100px);
+      margin: 2rem auto;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+    }
+
+    figure {
+      margin: 0;
+      overflow: hidden;
+      border: 1px solid #d6cfbf;
+      border-radius: 10px;
+      background: #fff;
+      box-shadow: 0 5px 16px rgb(54 90 59 / 12%);
+    }
+
+    .image-frame {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 280px;
+      padding: 0.75rem;
+      background: #e8e4da;
+    }
+
+    img {
+      display: block;
+      width: auto;
+      height: 280px;
+      max-width: 100%;
+      object-fit: contain;
+    }
+
+    figcaption {
+      min-height: 145px;
+      padding: 1rem;
+      line-height: 1.45;
+    }
+
+    figcaption strong {
+      display: block;
+      margin-bottom: 0.35rem;
+      font-size: 1.1rem;
+    }
+
+    figcaption a {
+      color: #2d5e9e;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Large Cats</h1>
+  </header>
+
+  <main>
+    <div class="gallery">
+      <figure>
+        <div class="image-frame">
+          <img src="images/lion.jpg" height="280" alt="Male lion sitting in a nature reserve">
+        </div>
+        <figcaption>
+          <strong>Male Lion</strong>
+          Charles J. Sharp, via
+          <a href="https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
+          Licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <div class="image-frame">
+          <img src="images/leopard.jpg" height="280" alt="Leopard standing in Kruger National Park">
+        </div>
+        <figcaption>
+          <strong>Leopard</strong>
+          Charles J. Sharp, via
+          <a href="https://commons.wikimedia.org/wiki/File:Leopard_(Panthera_pardus_pardus)_Kruger.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
+          Licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <div class="image-frame">
+          <img src="images/tiger.jpg" height="280" alt="Close-up of an Amur tiger eye">
+        </div>
+        <figcaption>
+          <strong>Amur Tiger</strong>
+          Derek and Julie Ramsey, edit by Chris_huh, via
+          <a href="https://commons.wikimedia.org/wiki/File:Amur_Tiger_Panthera_tigris_altaica_Eye_2112px_edit.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
+          Public domain.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <div class="image-frame">
+          <img src="images/cheetah.jpg" height="280" alt="Female cheetah in South Africa">
+        </div>
+        <figcaption>
+          <strong>Cheetah</strong>
+          Charles J. Sharp, via
+          <a href="https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
+          Licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.
+        </figcaption>
+      </figure>
+    </div>
+  </main>
+</body>
+</html>

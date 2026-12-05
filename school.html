@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News Desk | Your Community News Hub</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #172033;
+      background: #f3f6fa;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 2rem 1.25rem;
+      color: #fff;
+      background: #17345c;
+    }
+
+    header > div,
+    main {
+      width: min(100% - 2rem, 760px);
+      margin: 0 auto;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: clamp(2rem, 6vw, 3rem);
+    }
+
+    header p {
+      margin: 0.35rem 0 0;
+      color: #d7e5f7;
+    }
+
+    main {
+      padding: 2rem 0 3rem;
+    }
+
+    section {
+      margin-bottom: 1.25rem;
+      padding: 1.5rem;
+      border: 1px solid #dce4ee;
+      border-radius: 0.75rem;
+      background: #fff;
+      box-shadow: 0 4px 14px rgb(23 52 92 / 6%);
+    }
+
+    h2 {
+      margin-top: 0;
+      line-height: 1.25;
+    }
+
+    a {
+      color: #1458a0;
+      font-weight: 700;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #e29b18;
+      outline-offset: 3px;
+    }
+
+    .eyebrow {
+      margin-bottom: 0.35rem;
+      color: #52657d;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <header id="hub">
+    <div>
+      <h1>News Desk</h1>
+      <p>Your community hub for useful, timely stories.</p>
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="latest-heading">
+      <p class="eyebrow">Latest article</p>
+      <h2 id="latest-heading">Staying Ready for Severe Weather</h2>
+      <p>
+        Severe weather can develop quickly. Read our short guide to alerts,
+        household plans, and simple steps that can help you and your neighbors
+        prepare.
+      </p>
+      <p><a href="#article" target="_self">Read the news article</a></p>
+    </section>
+
+    <section aria-labelledby="source-heading">
+      <p class="eyebrow">More coverage</p>
+      <h2 id="source-heading">Weather news from The Associated Press</h2>
+      <p>
+        Explore reporting and updates on weather events from a trusted
+        international news organization.
+      </p>
+      <p>
+        <a href="https://apnews.com/hub/weather" target="_blank" rel="noopener noreferrer">
+          Visit the AP weather news page
+        </a>
+      </p>
+    </section>
+
+    <article id="article">
+      <section aria-labelledby="article-heading">
+        <p class="eyebrow">News Desk | Community preparedness</p>
+        <h2 id="article-heading">Staying Ready for Severe Weather</h2>
+        <p>
+          Weather alerts give communities time to prepare for dangerous
+          conditions. Check local forecasts, keep essential supplies nearby,
+          and follow official instructions during severe weather.
+        </p>
+        <p>
+          Make a household communication plan and check on neighbors who may
+          need assistance. A few simple preparations can make it easier to act
+          calmly when conditions change.
+        </p>
+        <p>
+          <a href="#hub" target="_self">Back to the News Desk home page</a>
+        </p>
+        <p>
+          <a
+            href="data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIgNzkyXSAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSA0IDAgUiA+PiA+PiAvQ29udGVudHMgNSAwIFIgPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0aWNhID4+CmVuZG9iago1IDAgb2JqCjw8IC9MZW5ndGggNDQ5ID4+CnN0cmVhbQpCVAovRjEgMjAgVGYKNzIgNzQwIFRkCihOZXdzIERlc2s6IFN0YXlpbmcgUmVhZHkgZm9yIFNldmVyZSBXZWF0aGVyKSBUagovRjEgMTIgVGYKMCAtMzIgVGQKKFdlYXRoZXIgYWxlcnRzIGdpdmUgY29tbXVuaXRpZXMgdGltZSB0byBwcmVwYXJlIGZvciBkYW5nZXJvdXMgY29uZGl0aW9ucy4pIFRqCjAgLTIwIFRkCihDaGVjayBsb2NhbCBmb3JlY2FzdHMsIGtlZXAgZXNzZW50aWFsIHN1cHBsaWVzIG5lYXJieSwgYW5kIGZvbGxvdyBvZmZpY2lhbCkgVGoKMCAtMjAgVGQKKGluc3RydWN0aW9ucyBkdXJpbmcgc2V2ZXJlIHdlYXRoZXIuIE1ha2UgYSBob3VzZWhvbGQgY29tbXVuaWNhdGlvbiBwbGFuLCkgVGoKMCAtMjAgVGQKKGFuZCBjaGVjayBvbiBuZWlnaGJvcnMgd2hvIG1heSBuZWVkIGFzc2lzdGFuY2UuKSBUagowIC0zNiBUZAooTmV3cyBhcnRpY2xlIC0gTmV3cyBEZXNrKSBUagpFVAplbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA2CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAwOSAwMDAwMCBuIAowMDAwMDAwMDU4IDAwMDAwIG4gCjAwMDAwMDAxMTUgMDAwMDAgbiAKMDAwMDAwMDI0MSAwMDAwMCBuIAowMDAwMDAwMzExIDAwMDAwIG4gCnRyYWlsZXIKPDwgL1NpemUgNiAvUm9vdCAxIDAgUiA+PgpzdGFydHhyZWYKODExCiUlRU9GCg=="
+            target="_blank"
+            rel="noopener"
+          >
+            Open the article as a PDF
+          </a>
+        </p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
