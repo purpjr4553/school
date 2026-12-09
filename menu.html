@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sunrise Bistro Menus</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 30px 12px 40px;
+      background: #f1e7d3;
+      color: #251c15;
+      font-family: Georgia, "Times New Roman", serif;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 24px;
+      font-size: 42px;
+    }
+
+    .logo {
+      display: block;
+      width: 90px;
+      height: 90px;
+      margin: 0 auto 8px;
+    }
+
+    .menu-board {
+      display: inline-block;
+      max-width: 100%;
+      margin: 0 auto;
+    }
+
+    .menu {
+      display: inline-block;
+      width: 400px;
+      height: 550px;
+      margin: 10px 12px;
+      padding: 22px 28px;
+      border: 8px double #6b3f21;
+      border-radius: 12px;
+      overflow: hidden;
+      vertical-align: top;
+      text-align: left;
+      box-shadow: 0 8px 18px rgba(74, 47, 29, 0.25);
+    }
+
+    .breakfast {
+      background-image:
+        linear-gradient(rgba(255, 248, 224, 0.82), rgba(255, 248, 224, 0.82)),
+        url("https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=800&q=80");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    .lunch {
+      background-image:
+        linear-gradient(rgba(244, 255, 235, 0.84), rgba(244, 255, 235, 0.84)),
+        url("https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80");
+      background-position: top left;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    .dinner {
+      background-image:
+        linear-gradient(rgba(43, 28, 25, 0.78), rgba(43, 28, 25, 0.78)),
+        url("https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80");
+      background-position: bottom right;
+      background-repeat: repeat-y;
+      background-size: cover;
+      color: #fff8e7;
+      border-color: #d7b56d;
+    }
+
+    .menu h2 {
+      margin: 0 0 4px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid currentColor;
+      font-size: 34px;
+      text-align: center;
+    }
+
+    .menu h3 {
+      margin: 14px 0 4px;
+      font-size: 19px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .menu p {
+      margin: 6px 0;
+      line-height: 1.28;
+      font-size: 16px;
+    }
+
+    .item {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .item strong {
+      font-weight: 700;
+    }
+
+    .footer {
+      margin-top: 12px;
+      padding-top: 8px;
+      border-top: 1px solid currentColor;
+      text-align: center;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <img
+    class="logo"
+    src="https://s3.amazonaws.com/content.accelerate-ed.com/Secondary/docs/BasicWebDesign_AE/images/shutterstock_1038212569.png"
+    alt="Sunrise Bistro logo"
+  >
+  <h1>Sunrise Bistro</h1>
+
+  <main class="menu-board">
+    <div class="menu breakfast">
+      <h2>Breakfast</h2>
+
+      <h3>Morning Favorites</h3>
+      <p class="item"><strong>Garden Omelet</strong><span>$10</span></p>
+      <p>Three eggs, peppers, spinach, and cheddar.</p>
+      <p class="item"><strong>Buttermilk Pancakes</strong><span>$9</span></p>
+      <p>Stacked with berries and maple syrup.</p>
+      <p class="item"><strong>Belgian Waffle</strong><span>$9</span></p>
+      <p>Whipped cream and warm fruit compote.</p>
+
+      <h3>Drinks</h3>
+      <p class="item"><strong>Fresh Orange Juice</strong><span>$4</span></p>
+      <p class="item"><strong>Cinnamon Latte</strong><span>$5</span></p>
+
+      <div class="footer">Served daily from 7:00–11:30</div>
+    </div>
+
+    <div class="menu lunch">
+      <h2>Lunch</h2>
+
+      <h3>From the Kitchen</h3>
+      <p class="item"><strong>Harvest Chicken Salad</strong><span>$12</span></p>
+      <p>Chicken, greens, apple, walnuts, and vinaigrette.</p>
+      <p class="item"><strong>Tomato Basil Soup</strong><span>$8</span></p>
+      <p>Creamy tomato soup with a grilled cheese bite.</p>
+      <p class="item"><strong>Roasted Veggie Wrap</strong><span>$11</span></p>
+      <p>Hummus, vegetables, feta, and greens.</p>
+
+      <h3>Drinks</h3>
+      <p class="item"><strong>Peach Iced Tea</strong><span>$4</span></p>
+      <p class="item"><strong>Lemon Sparkler</strong><span>$5</span></p>
+
+      <div class="footer">Served daily from 11:30–4:00</div>
+    </div>
+
+    <div class="menu dinner">
+      <h2>Dinner</h2>
+
+      <h3>Chef's Selections</h3>
+      <p class="item"><strong>Herb-Grilled Salmon</strong><span>$21</span></p>
+      <p>With rosemary potatoes and seasonal greens.</p>
+      <p class="item"><strong>Steak Frites</strong><span>$24</span></p>
+      <p>Fire-grilled steak, fries, and pepper sauce.</p>
+      <p class="item"><strong>Wild Mushroom Pasta</strong><span>$18</span></p>
+      <p>Fresh pasta, mushrooms, cream, and parmesan.</p>
+
+      <h3>Drinks</h3>
+      <p class="item"><strong>Berry Lemonade</strong><span>$5</span></p>
+      <p class="item"><strong>Vanilla Chai</strong><span>$5</span></p>
+
+      <div class="footer">Served daily from 4:00–close</div>
+    </div>
+  </main>
+</body>
+</html>
