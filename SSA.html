@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Busy Day Schedule</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #203047;
+      background: #f2f6fb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 2.5rem 1rem;
+      text-align: center;
+      color: #fff;
+      background: #245c73;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: clamp(2rem, 6vw, 3rem);
+    }
+
+    header p {
+      margin: 0.5rem 0 0;
+      color: #dcecf2;
+    }
+
+    main {
+      width: min(100% - 2rem, 850px);
+      margin: 2rem auto;
+    }
+
+    .schedule-card {
+      padding: clamp(1rem, 4vw, 2rem);
+      border: 1px solid #d6e2eb;
+      border-radius: 1rem;
+      background: #fff;
+      box-shadow: 0 8px 24px rgb(32 48 71 / 8%);
+    }
+
+    h2 {
+      margin: 0 0 0.25rem;
+      color: #245c73;
+    }
+
+    .intro {
+      margin-top: 0;
+      color: #536579;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      min-width: 500px;
+      border-collapse: collapse;
+      border: 2px solid #245c73;
+      text-align: left;
+    }
+
+    .time-column {
+      width: 28%;
+      background: #e8f2f6;
+    }
+
+    th,
+    td {
+      padding: 0.8rem 1rem;
+      border: 1px solid #c8d7e1;
+    }
+
+    thead th {
+      color: #fff;
+      background: #245c73;
+      font-size: 1rem;
+      letter-spacing: 0.03em;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #f4f8fa;
+    }
+
+    tbody tr.important-row {
+      color: #173c4d;
+      background: #dceef4;
+      font-weight: 700;
+    }
+
+    tbody th[scope="row"] {
+      font-weight: 700;
+    }
+
+    footer {
+      margin-top: 1.25rem;
+      color: #647587;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Busy Day</h1>
+    <p>A full day of school, errands, and time to recharge</p>
+  </header>
+
+  <main>
+    <section class="schedule-card" aria-labelledby="schedule-heading">
+      <h2 id="schedule-heading">Thursday Schedule</h2>
+      <p class="intro">Here’s how I planned a busy weekday, from the morning routine to winding down.</p>
+      <div class="table-wrap">
+        <table>
+          <colgroup>
+            <col class="time-column">
+            <col>
+          </colgroup>
+          <thead>
+            <tr>
+              <th scope="col">Time</th>
+              <th scope="col">Event</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">6:30–7:00 a.m.</th>
+              <td>Wake up, get dressed, and make my bed</td>
+            </tr>
+            <tr>
+              <th scope="row">7:00–7:30 a.m.</th>
+              <td>Eat breakfast and pack lunch</td>
+            </tr>
+            <tr class="important-row">
+              <th scope="row">7:30–8:00 a.m.</th>
+              <td>Travel to school</td>
+            </tr>
+            <tr>
+              <th scope="row">8:00 a.m.–3:00 p.m.</th>
+              <td>Attend classes and eat lunch with friends</td>
+            </tr>
+            <tr>
+              <th scope="row">3:00–4:00 p.m.</th>
+              <td>Stay after school for basketball practice</td>
+            </tr>
+            <tr class="important-row">
+              <th scope="row">4:00–4:30 p.m.</th>
+              <td>Stop at the grocery store to pick up a few things</td>
+            </tr>
+            <tr>
+              <th scope="row">4:30–5:00 p.m.</th>
+              <td>Head home and have a snack</td>
+            </tr>
+            <tr>
+              <th scope="row">5:00–6:00 p.m.</th>
+              <td>Finish math and science homework</td>
+            </tr>
+            <tr>
+              <th scope="row">6:00–6:45 p.m.</th>
+              <td>Make dinner and eat with my family</td>
+            </tr>
+            <tr>
+              <th scope="row">6:45–7:15 p.m.</th>
+              <td>Wash dishes and take out the recycling</td>
+            </tr>
+            <tr>
+              <th scope="row">7:15–8:00 p.m.</th>
+              <td>Review notes and pack my backpack for tomorrow</td>
+            </tr>
+            <tr>
+              <th scope="row">8:00–9:00 p.m.</th>
+              <td>Relax, read, and get ready for bed</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <footer>12 events planned — a busy day made easier with a schedule.</footer>
+    </section>
+  </main>
+</body>
+</html>
