@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fish Puzzle | Grid &amp; Flexbox</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #17323b;
+      background: #e8f0ed;
+      font-synthesis: none;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: clamp(1rem, 4vw, 3.5rem);
+      background:
+        radial-gradient(ellipse at 86% 8%, rgb(183 218 207 / 65%), transparent 32rem),
+        #e8f0ed;
+    }
+
+    .assignment {
+      display: grid;
+      grid-template-areas:
+        "identity"
+        "puzzle"
+        "date";
+      gap: 1.25rem;
+      width: min(100%, 980px);
+      margin: 0 auto;
+    }
+
+    .panel {
+      border: 1px solid #d5e2dd;
+      border-radius: 1.25rem;
+      background: #fffefa;
+      box-shadow: 0 1rem 2.5rem rgb(23 50 59 / 8%);
+    }
+
+    .identity {
+      grid-area: identity;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.5rem;
+      padding: clamp(1.5rem, 5vw, 3rem);
+      background: #153d46;
+      color: #f7fbf8;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.75rem;
+      color: #9dd5c4;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      margin-bottom: 0.35rem;
+      font-size: clamp(2rem, 6vw, 3.5rem);
+      letter-spacing: -0.045em;
+      line-height: 1.05;
+    }
+
+    .student {
+      margin: 0;
+      color: #d3e4df;
+      font-size: 1.05rem;
+    }
+
+    .puzzle-tag {
+      flex: 0 0 auto;
+      padding: 0.65rem 0.9rem;
+      border: 1px solid rgb(255 255 255 / 28%);
+      border-radius: 999px;
+      color: #f4c77c;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .puzzle-section {
+      grid-area: puzzle;
+      padding: clamp(1.25rem, 4vw, 2.5rem);
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    h2 {
+      margin-bottom: 0;
+      font-size: clamp(1.25rem, 3vw, 1.7rem);
+      letter-spacing: -0.025em;
+    }
+
+    .tile-count {
+      margin: 0;
+      color: #678078;
+      font-size: 0.9rem;
+    }
+
+    .puzzle-frame {
+      width: min(100%, 600px);
+      margin: 0 auto;
+      overflow: hidden;
+      border: 0.5rem solid #f1e7d5;
+      border-radius: 0.75rem;
+      background: #dce8e4;
+      box-shadow: 0 0.8rem 1.8rem rgb(23 50 59 / 13%);
+    }
+
+    .puzzle {
+      display: flex;
+      flex-wrap: wrap;
+      width: 100%;
+    }
+
+    figure {
+      margin: 0;
+    }
+
+    .piece {
+      flex: 0 0 33.333333%;
+      width: 33.333333%;
+      height: auto;
+      display: block;
+    }
+
+    .piece-d { order: 1; }
+    .piece-a { order: 2; }
+    .piece-g { order: 3; }
+    .piece-h { order: 4; }
+    .piece-b { order: 5; }
+    .piece-c { order: 6; }
+    .piece-f { order: 7; }
+    .piece-i { order: 8; }
+    .piece-e { order: 9; }
+    .piece-trick { display: none; }
+
+    figcaption {
+      margin-top: 1rem;
+      color: #58716a;
+      font-size: 0.92rem;
+      text-align: center;
+    }
+
+    .completion {
+      grid-area: date;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.2rem clamp(1.25rem, 4vw, 2rem);
+    }
+
+    .completion-label {
+      margin: 0;
+      color: #678078;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .completion time {
+      color: #153d46;
+      font-weight: 700;
+    }
+
+    @media (max-width: 520px) {
+      .identity {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="assignment">
+    <header class="identity panel">
+      <div>
+        <p class="eyebrow">Layout lab · 04.4</p>
+        <h1>Grid &amp; Flexbox</h1>
+        <p class="student">Student: Tyler</p>
+      </div>
+      <span class="puzzle-tag">Selected puzzle: Fish</span>
+    </header>
+
+    <section class="puzzle-section panel" aria-labelledby="puzzle-title">
+      <div class="section-heading">
+        <h2 id="puzzle-title">A school of goldfish</h2>
+        <p class="tile-count">Nine pieces · one hidden decoy</p>
+      </div>
+      <figure>
+        <div class="puzzle-frame">
+          <div class="puzzle" role="img" aria-label="A completed aquarium picture with colorful goldfish swimming over gravel.">
+            <img class="piece piece-a" src="images/fish-puzzle/puzzle3_A.jpg" alt="">
+            <img class="piece piece-b" src="images/fish-puzzle/puzzle3_B.jpg" alt="">
+            <img class="piece piece-c" src="images/fish-puzzle/puzzle3_C.jpg" alt="">
+            <img class="piece piece-d" src="images/fish-puzzle/puzzle3_D.jpg" alt="">
+            <img class="piece piece-e" src="images/fish-puzzle/puzzle3_E.jpg" alt="">
+            <img class="piece piece-f" src="images/fish-puzzle/puzzle3_F.jpg" alt="">
+            <img class="piece piece-g" src="images/fish-puzzle/puzzle3_G.jpg" alt="">
+            <img class="piece piece-h" src="images/fish-puzzle/puzzle3_H.jpg" alt="">
+            <img class="piece piece-i" src="images/fish-puzzle/puzzle3_I.jpg" alt="">
+            <img class="piece piece-trick" src="images/fish-puzzle/puzzle3_J.jpg" alt="">
+          </div>
+        </div>
+        <figcaption>Flexbox brings the puzzle pieces together into one picture.</figcaption>
+      </figure>
+    </section>
+
+    <footer class="completion panel">
+      <p class="completion-label">Assignment completed</p>
+      <time datetime="2026-12-13">December 13, 2026</time>
+    </footer>
+  </main>
+</body>
+</html>
