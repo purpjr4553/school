@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baseball Scorecard</title>
+  <link rel="stylesheet" href="scorecards.css">
+</head>
+<body>
+  <main class="scorecard-page">
+    <header class="page-header">
+      <p class="eyebrow">Nine-inning scorecard</p>
+      <h1>Baseball</h1>
+      <p>Enter the team names and record runs for each inning.</p>
+    </header>
+
+    <section class="scorecard-panel" aria-labelledby="baseball-title">
+      <h2 id="baseball-title">Game Scorecard</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Baseball runs by inning</caption>
+          <thead>
+            <tr>
+              <th scope="col">Team</th>
+              <th scope="col">1</th>
+              <th scope="col">2</th>
+              <th scope="col">3</th>
+              <th scope="col">4</th>
+              <th scope="col">5</th>
+              <th scope="col">6</th>
+              <th scope="col">7</th>
+              <th scope="col">8</th>
+              <th scope="col">9</th>
+              <th scope="col">R</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><label for="away-team-name">Away team</label><input class="name-input" id="away-team-name" type="text" placeholder="Team name"></th>
+              <td><input aria-label="Away team, inning 1" type="number" min="0"></td>
+              <td><input aria-label="Away team, inning 2" type="number" min="0"></td>
+              <td><input aria-label="Away team, inning 3" type="number" min="0"></td>
+              <td><input aria-label="Away team, inning 4" type="number" min="0"></td>
+              <td><input aria-label="Away team, inning 5" type="number" min="0"></td>
+              <td><input aria-label="Away team, inning 6" type="number" min="0"></td>
+              <td><input aria-label="Away team, inning 7" type="number" min="0"></td>
+              <td><input aria-label="Away team, inning 8" type="number" min="0"></td>
+              <td><input aria-label="Away team, inning 9" type="number" min="0"></td>
+              <td><input aria-label="Away team, runs" type="number" min="0"></td>
+            </tr>
+            <tr>
+              <th scope="row"><label for="home-team-name">Home team</label><input class="name-input" id="home-team-name" type="text" placeholder="Team name"></th>
+              <td><input aria-label="Home team, inning 1" type="number" min="0"></td>
+              <td><input aria-label="Home team, inning 2" type="number" min="0"></td>
+              <td><input aria-label="Home team, inning 3" type="number" min="0"></td>
+              <td><input aria-label="Home team, inning 4" type="number" min="0"></td>
+              <td><input aria-label="Home team, inning 5" type="number" min="0"></td>
+              <td><input aria-label="Home team, inning 6" type="number" min="0"></td>
+              <td><input aria-label="Home team, inning 7" type="number" min="0"></td>
+              <td><input aria-label="Home team, inning 8" type="number" min="0"></td>
+              <td><input aria-label="Home team, inning 9" type="number" min="0"></td>
+              <td><input aria-label="Home team, runs" type="number" min="0"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Golf Scorecard</title>
+  <link rel="stylesheet" href="scorecards.css">
+</head>
+<body>
+  <main class="scorecard-page">
+    <header class="page-header">
+      <p class="eyebrow">Nine-hole scorecard</p>
+      <h1>Golf</h1>
+      <p>Enter the players and record each hole's score.</p>
+    </header>
+
+    <section class="scorecard-panel" aria-labelledby="golf-title">
+      <h2 id="golf-title">Course Scorecard</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Golf scores by hole</caption>
+          <thead>
+            <tr>
+              <th scope="col">Hole</th>
+              <th scope="col">Par</th>
+              <th scope="col"><label for="golf-player-1-name">Player 1</label><input class="name-input" id="golf-player-1-name" type="text" placeholder="Name"></th>
+              <th scope="col"><label for="golf-player-2-name">Player 2</label><input class="name-input" id="golf-player-2-name" type="text" placeholder="Name"></th>
+              <th scope="col"><label for="golf-player-3-name">Player 3</label><input class="name-input" id="golf-player-3-name" type="text" placeholder="Name"></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">1</th><td>4</td><td><input aria-label="Player 1, hole 1" type="number" min="1"></td><td><input aria-label="Player 2, hole 1" type="number" min="1"></td><td><input aria-label="Player 3, hole 1" type="number" min="1"></td></tr>
+            <tr><th scope="row">2</th><td>3</td><td><input aria-label="Player 1, hole 2" type="number" min="1"></td><td><input aria-label="Player 2, hole 2" type="number" min="1"></td><td><input aria-label="Player 3, hole 2" type="number" min="1"></td></tr>
+            <tr><th scope="row">3</th><td>5</td><td><input aria-label="Player 1, hole 3" type="number" min="1"></td><td><input aria-label="Player 2, hole 3" type="number" min="1"></td><td><input aria-label="Player 3, hole 3" type="number" min="1"></td></tr>
+            <tr><th scope="row">4</th><td>4</td><td><input aria-label="Player 1, hole 4" type="number" min="1"></td><td><input aria-label="Player 2, hole 4" type="number" min="1"></td><td><input aria-label="Player 3, hole 4" type="number" min="1"></td></tr>
+            <tr><th scope="row">5</th><td>4</td><td><input aria-label="Player 1, hole 5" type="number" min="1"></td><td><input aria-label="Player 2, hole 5" type="number" min="1"></td><td><input aria-label="Player 3, hole 5" type="number" min="1"></td></tr>
+            <tr><th scope="row">6</th><td>3</td><td><input aria-label="Player 1, hole 6" type="number" min="1"></td><td><input aria-label="Player 2, hole 6" type="number" min="1"></td><td><input aria-label="Player 3, hole 6" type="number" min="1"></td></tr>
+            <tr><th scope="row">7</th><td>5</td><td><input aria-label="Player 1, hole 7" type="number" min="1"></td><td><input aria-label="Player 2, hole 7" type="number" min="1"></td><td><input aria-label="Player 3, hole 7" type="number" min="1"></td></tr>
+            <tr><th scope="row">8</th><td>4</td><td><input aria-label="Player 1, hole 8" type="number" min="1"></td><td><input aria-label="Player 2, hole 8" type="number" min="1"></td><td><input aria-label="Player 3, hole 8" type="number" min="1"></td></tr>
+            <tr><th scope="row">9</th><td>4</td><td><input aria-label="Player 1, hole 9" type="number" min="1"></td><td><input aria-label="Player 2, hole 9" type="number" min="1"></td><td><input aria-label="Player 3, hole 9" type="number" min="1"></td></tr>
+          </tbody>
+          <tfoot>
+            <tr><th scope="row">Total</th><td>36</td><td><input aria-label="Player 1 total" type="number" min="1"></td><td><input aria-label="Player 2 total" type="number" min="1"></td><td><input aria-label="Player 3 total" type="number" min="1"></td></tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

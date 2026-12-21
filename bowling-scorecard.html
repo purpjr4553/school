@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bowling Scorecard</title>
+  <link rel="stylesheet" href="scorecards.css">
+</head>
+<body>
+  <main class="scorecard-page">
+    <header class="page-header">
+      <p class="eyebrow">Ten-frame scorecard</p>
+      <h1>Bowling</h1>
+      <p>Enter the players and record each frame's score.</p>
+    </header>
+
+    <section class="scorecard-panel" aria-labelledby="bowling-title">
+      <h2 id="bowling-title">Lane Scorecard</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Bowling scores by frame</caption>
+          <thead>
+            <tr>
+              <th scope="col">Player</th>
+              <th scope="col">1</th>
+              <th scope="col">2</th>
+              <th scope="col">3</th>
+              <th scope="col">4</th>
+              <th scope="col">5</th>
+              <th scope="col">6</th>
+              <th scope="col">7</th>
+              <th scope="col">8</th>
+              <th scope="col">9</th>
+              <th scope="col">10</th>
+              <th scope="col">Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><label for="bowler-1-name">Bowler 1</label><input class="name-input" id="bowler-1-name" type="text" placeholder="Name"></th>
+              <td><input aria-label="Bowler 1, frame 1" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 1, frame 2" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 1, frame 3" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 1, frame 4" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 1, frame 5" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 1, frame 6" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 1, frame 7" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 1, frame 8" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 1, frame 9" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 1, frame 10" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 1 total" type="number" min="0" max="300"></td>
+            </tr>
+            <tr>
+              <th scope="row"><label for="bowler-2-name">Bowler 2</label><input class="name-input" id="bowler-2-name" type="text" placeholder="Name"></th>
+              <td><input aria-label="Bowler 2, frame 1" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 2, frame 2" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 2, frame 3" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 2, frame 4" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 2, frame 5" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 2, frame 6" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 2, frame 7" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 2, frame 8" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 2, frame 9" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 2, frame 10" type="number" min="0" max="30"></td>
+              <td><input aria-label="Bowler 2 total" type="number" min="0" max="300"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
